@@ -31,7 +31,7 @@ inicio
 
     para i de 1 ate numeroDeAlunos faca
       escreval("Digite a nota do aluno:", i, ": ")
-      escreval(notaAluno)
+      leia(notaAluno)
       somaNotas <- somaNotas + notaAluno
     fimpara
 
