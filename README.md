@@ -12,14 +12,36 @@ Para resolver esse problema, foi utilizada uma estrutura de repetição `PARA...
 
 O algoritmo funciona da seguinte maneira:
 
-1. Inicializa a variável `somaNotas` com zero.
-2. Solicita a quantidade de alunos da turma.
-3. Utiliza a estrutura `REPITA...ATÉ` para garantir que a quantidade informada seja maior que zero.
-4. Utiliza a estrutura `PARA...FAÇA` para percorrer a quantidade de alunos, solicitando e armazenando temporariamente cada nota.
-5. Adiciona cada nota à variável `somaNotas`.
-6. Ao terminar a repetição, calcula a média dividindo a soma das notas pela quantidade de alunos.
-7. Exibe o resultado na tela.
+```visualg
+algoritmo "CalculaMediaTurma"
 
+var numeroDeAlunos, i: inteiro
+    notaAluno, somaNotas, mediaDaTurma: real
+
+inicio
+  somaNotas <- 0
+
+  repita
+    escreval("Quantos alunos tem a turma?" )
+    leia(numeroDeAlunos)
+    se numeroDeAlunos <= 0 entao
+      escreval("A quantidade de alunos deve ser maior que zero.")
+    fimse
+    ate numeroDeAlunos > 0
+
+    para i de 1 ate numeroDeAlunos faca
+      escreval("Digite a nota do aluno:", i, ": ")
+      escreval(notaAluno)
+      somaNotas <- somaNotas + notaAluno
+    fimpara
+
+    mediaDaTurma <- somaNotas / numeroDeAlunos
+
+    escreval("A média da turma é: ", mediaDaTurma)
+fimalgoritmo
+
+
+```
 ## Resultado
 
 Com essa implementação, o algoritmo não fica limitado a uma quantidade fixa de alunos. É possível calcular a média de turmas com 5, 100 ou até mesmo mais alunos, sem precisar modificar a estrutura do código.
