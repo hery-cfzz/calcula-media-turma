@@ -1,0 +1,29 @@
+algoritmo "CalculaMediaTurma"
+
+var numeroDeAlunos, i: inteiro
+    notaAluno, somaNotas, mediaDaTurma: real
+
+inicio
+  somaNotas <- 0
+
+  repita
+    escreval("Quantos alunos tem a turma?" )
+    leia(numeroDeAlunos)
+    se numeroDeAlunos <= 0 entao
+      escreval("A quantidade de alunos deve se maior que zero.")
+    fimse
+    ate numeroDeAlunos > 0
+
+    para i de 1 ate numeroDeAlunos faca
+      escreval("Digite a nota do aluno:", i, ": ")
+      leia(notaAluno)
+      escreval(notaAluno)
+      somaNotas <- somaNotas + notaAluno
+    fimpara
+
+    mediaDaTurma <- somaNotas / numeroDeAlunos
+
+    escreval("A média da turma é: ", mediaDaTurma)
+fimalgoritmo
+
+
